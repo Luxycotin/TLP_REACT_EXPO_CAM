@@ -1,5 +1,5 @@
-import { View, Text, Pressable } from "react-native";
-import { useRouter, useLocalSearchParams } from "expo-router";
+import { useLocalSearchParams, useRouter } from "expo-router";
+import { Pressable, Text, View } from "react-native";
 
 
 export default function Inicio(){
@@ -16,6 +16,16 @@ export default function Inicio(){
             <Pressable onPress={() => router.replace("/")} style={{backgroundColor:"#111827", padding:12, borderRadius:20, marginTop:8}}>
             <Text style={{color:"white", fontSize:20, fontWeight:"bold"}}>Cerrar Sesión</Text>
             </Pressable>
+
+            <Pressable
+  onPress={() => router.push("/productos")}
+  style={{ backgroundColor: "#16a34a", padding: 12, borderRadius: 20, marginTop: 8 }}
+>
+  <Text style={{ color: "white", fontSize: 20, fontWeight: "bold" }}>
+    Gestionar Productos
+  </Text>
+</Pressable>
+
         </View>
     )
 }

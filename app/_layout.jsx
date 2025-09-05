@@ -7,6 +7,8 @@ export default function RootLayout(){
       <Stack.Screen name="camara" options={{title: "Ingresar con rostro"}}/>
       <Stack.Screen name="camaraRegister" options={{title: "Registrar rostro"}}/>
       <Stack.Screen name="inicio" options={{title:"inicio"}}/>
+      <Stack.Screen nmae="productos" options={{title:"Productos"}}/>
+      <Stack.Screen name="Scanner" options={{title:"Escanear Codigo"}}/>
     </Stack>
   );
 }
